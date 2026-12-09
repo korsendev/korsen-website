@@ -135,7 +135,7 @@ export default async function BlogPostPage({ params }: Props) {
           <Content source={post.content} />
         </article>
         <div className="mt-14 max-w-[760px]">
-          <MnCard href={`/soluciones/${post.related.slug}`} label={`${C.relatedLabel}: ${post.related.title}`}>
+          <MnCard href={post.related.href ?? `/soluciones/${post.related.slug}`} label={`${C.relatedLabel}: ${post.related.title}`}>
             <p className="mn-kicker">{C.relatedLabel}</p>
             <p className="mn-h2 mt-3" style={{ fontSize: 26 }}>
               {post.related.title}

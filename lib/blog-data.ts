@@ -8,12 +8,64 @@ export type BlogPost = {
   readTime: string
   excerpt: string
   category: string
-  /** Solución de MAYNODE relacionada con el tema del artículo */
-  related: { slug: string; title: string }
+  /** Solución o servicio de MAYNODE relacionado con el tema del artículo. Sin href, enlaza a /soluciones/{slug}. */
+  related: { slug: string; title: string; href?: string }
   content: string
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "alerta-teamviewer-cve-2026-125690",
+    title: "Alerta crítica en TeamViewer: 10 recomendaciones para proteger tu empresa",
+    date: "9 de diciembre de 2026",
+    isoDate: "2026-12-09",
+    readTime: "5 min de lectura",
+    excerpt: "TeamViewer corrigió una vulnerabilidad con la puntuación máxima de gravedad (10.0). Qué pasó, qué versiones son seguras y 10 pasos para proteger tus equipos hoy.",
+    category: "Seguridad",
+    related: { slug: "infraestructura-seguridad-y-soporte", title: "Infraestructura, seguridad y soporte", href: "/servicios/infraestructura-seguridad-y-soporte" },
+    content: `
+El 7 de diciembre de 2026, TeamViewer publicó el boletín de seguridad TV-2026-1017 sobre una cadena de vulnerabilidades en sus clientes, registrada como **CVE-2026-125690**. Recibió una puntuación CVSS de **10.0 sobre 10**, la máxima posible.
+
+## Qué pasó
+- **Ejecución remota de código:** un atacante podría ejecutar código en un equipo con una versión vulnerable de TeamViewer.
+- **Sin contraseña ni clics:** no necesita autenticarse ni que la víctima haga nada.
+- **A través de la red:** se puede explotar a distancia.
+- **Productos afectados:** TeamViewer Remote, Tensor y ONE, incluidos el cliente completo, Host, QuickSupport y Portable.
+
+TeamViewer informó que no tiene indicios de que la falla se haya aprovechado y que, por ahora, no publicará los detalles técnicos para dar tiempo a que todos actualicen. Como protección temporal, los equipos sin actualizar solo aceptan conexiones de contactos con los que ya se habían conectado antes. Esa medida ayuda, pero **no reemplaza la actualización**.
+
+## Versiones corregidas
+- **Windows, macOS y Linux (Full Client, Host, QuickSupport):** 15.84.7
+- **Windows ARM:** 15.84.7
+- **TeamViewer Portable (Windows):** 15.84.7
+- **QuickSupport para iOS:** 15.84.419
+- **QuickSupport para Android:** 15.84.325
+
+Si usas una versión antigua o de mantenimiento, revisa el boletín oficial: TeamViewer también publicó parches para esas ramas.
+
+## 10 recomendaciones para proteger tu empresa
+1. **Actualiza hoy.** Instala la versión 15.84.7 o posterior en todas las computadoras, y la versión corregida de QuickSupport en los teléfonos desde la App Store o Google Play.
+2. **Haz un inventario.** Busca cada equipo que tenga TeamViewer instalado, incluidos los de soporte, los del personal remoto y los que casi nadie usa. Un equipo olvidado es el que queda sin actualizar.
+3. **Si no puedes actualizar, apágalo.** TeamViewer recomienda detener sus aplicaciones y servicios en los equipos que todavía no tengan el parche.
+4. **Desinstala lo que no uses.** Si un equipo ya no necesita acceso remoto, elimina TeamViewer. Cada programa de más es una puerta de más.
+5. **Activa las actualizaciones automáticas.** Configura TeamViewer para que se actualice solo y no dependa de que alguien se acuerde.
+6. **Protege las cuentas con dos factores.** Activa la verificación en dos pasos en todas las cuentas de TeamViewer de la empresa.
+7. **Limita quién puede conectarse.** Usa la lista de permitidos para que solo las cuentas de tu empresa puedan entrar a tus equipos.
+8. **Revisa las conexiones recientes.** Mira el historial de sesiones y busca accesos en horarios raros o de cuentas que no reconoces.
+9. **No dejes el acceso remoto solo.** En servidores y equipos críticos, agrega capas como una VPN, una red separada o un acceso controlado por identidad.
+10. **Ten un plan para cuando algo falle.** Respaldos que se prueban de verdad, una lista de contactos para emergencias y pasos claros para aislar un equipo comprometido.
+
+## Cómo revisar tu versión
+- **Windows y macOS:** abre TeamViewer y entra en Ayuda, luego Acerca de TeamViewer.
+- **Linux:** escribe teamviewer --version en la terminal.
+- **Teléfonos:** busca TeamViewer QuickSupport en la App Store o Google Play y revisa si tiene una actualización pendiente.
+
+## Cómo te ayudamos en MAYNODE
+Revisamos los equipos de tu empresa, aplicamos las actualizaciones de seguridad, configuramos el acceso remoto con verificación en dos pasos y listas de permitidos, y dejamos respaldos automáticos funcionando. Con nuestros planes de soporte, las alertas como esta se atienden el mismo día.
+
+Fuente: boletín de seguridad TV-2026-1017 de TeamViewer y registro CVE-2026-125690 del NIST.
+    `,
+  },
   {
     slug: "optimizacion-velocidad-ventas",
     title: "Por qué la velocidad de tu web afecta tus ventas",
