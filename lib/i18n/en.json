@@ -1235,5 +1235,19 @@
  "¿Cuánto tarda una app móvil?": "How long does a mobile app take?",
  "La primera versión se publica en 4–6 semanas, con avances funcionando desde la primera semana.": "The first version is published in 4–6 weeks, with working progress from the first week.",
  "¿La app funciona sin internet?": "Does the app work without internet?",
- "Sí, podemos construirla con modo sin conexión para que siga operando y sincronice después.": "Yes, we can build it with offline mode so it keeps operating and syncs afterwards."
+ "Sí, podemos construirla con modo sin conexión para que siga operando y sincronice después.": "Yes, we can build it with offline mode so it keeps operating and syncs afterwards.",
+ "Abrir asistente de MAYNODE": "Open MAYNODE assistant",
+ "Cerrar asistente": "Close assistant",
+ "Asistente MAYNODE": "MAYNODE Assistant",
+ "Respuestas al instante sobre nuestros servicios": "Instant answers about our services",
+ "Hola, soy el asistente de MAYNODE. Pregúntame sobre servicios, soluciones, proyectos o cómo trabajamos.": "Hi, I'm the MAYNODE assistant. Ask me about our services, solutions, projects or how we work.",
+ "¿Qué servicios ofrecen?": "What services do you offer?",
+ "¿Cómo trabajan un proyecto?": "How do you run a project?",
+ "¿Hacen apps móviles?": "Do you build mobile apps?",
+ "¿Cuánto tarda un proyecto?": "How long does a project take?",
+ "Escribe tu pregunta…": "Type your question…",
+ "Enviar": "Send",
+ "Escribiendo": "Typing",
+ "Prefiero hablar con una persona por WhatsApp": "I'd rather talk to a person on WhatsApp",
+ "No pude responder en este momento. Escríbenos por WhatsApp y te atendemos enseguida.": "I couldn't answer right now. Message us on WhatsApp and we'll help you right away."
 }

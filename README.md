@@ -17,3 +17,14 @@ npm run build   # build de producción
 - `public/brand/`: logos, isotipo, foto del CEO y mapas.
 
 Los videos de marca no se versionan (`*.mp4` en `.gitignore`).
+
+## Contacto y WhatsApp
+El número vive en un solo lugar: `SITE.phone` / `SITE.phoneE164` en `lib/content/global.ts`. Botón flotante, formulario de diagnóstico, CTA, encabezado, pie, contacto, JSON-LD y `llms.txt` lo leen de ahí.
+
+## Asistente virtual (chatbot)
+- Widget: `components/chat-widget.tsx` (botón flotante sobre el de WhatsApp). Textos en `CHAT` (`lib/content/global.ts`).
+- API: `app/api/chat/route.ts` → Claude (Anthropic) en streaming.
+- Conocimiento: `lib/chat-knowledge.ts` usa `buildLlmsFull()`, el mismo contenido de `/llms-full.txt`; al cambiar el copy del sitio, el asistente se actualiza solo.
+- Variables de entorno (Vercel):
+  - `ANTHROPIC_API_KEY` (obligatoria; sin ella el chat responde derivando a WhatsApp).
+  - `ANTHROPIC_MODEL` (opcional, por defecto `claude-haiku-5-5`).

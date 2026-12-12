@@ -114,7 +114,7 @@ export function Header() {
               <a href={`mailto:${SITE.email}`} className="block hover:text-[var(--mn-accent)]">
                 {SITE.email}
               </a>
-              <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="block hover:text-[var(--mn-accent)]">
+              <a href={`tel:${SITE.phoneE164}`} className="block hover:text-[var(--mn-accent)]">
                 {SITE.phone}
               </a>
             </div>

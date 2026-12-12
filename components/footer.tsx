@@ -42,7 +42,7 @@ export function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="transition-colors hover:text-[var(--mn-accent)]">
+                  <a href={`tel:${SITE.phoneE164}`} className="transition-colors hover:text-[var(--mn-accent)]">
                     {SITE.phone}
                   </a>
                 </li>

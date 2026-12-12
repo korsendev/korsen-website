@@ -8,6 +8,7 @@ import { TransitionBar } from "@/components/transition-bar"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { WhatsAppButton } from "@/components/whatsapp-button"
+import { ChatWidget } from "@/components/chat-widget"
 import { SiteJsonLd } from "@/components/json-ld"
 import { AutoTranslate } from "@/components/auto-translate"
 import { I18N_BOOT_SCRIPT } from "@/lib/i18n/boot"
@@ -96,6 +97,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="contenido">{children}</main>
         <Footer />
         <WhatsAppButton />
+        <ChatWidget />
         <AutoTranslate />
         <Analytics />
       </body>

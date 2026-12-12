@@ -25,14 +25,14 @@
 ### 0.3 Header
 - **Navegación:** Soluciones · Servicios · Proyectos · Productos · Cómo trabajamos · Nosotros
 - **Botón:** Evaluar proyecto →
-- **Menú móvil, pie:** team@maynode.dev · +44 7848 445738
+- **Menú móvil, pie:** team@maynode.dev · +1 (849) 439-3578
 
 ### 0.4 Footer
 - **Frase:** Convertimos problemas de negocio en software que produce resultados.
 - **Columna Soluciones:** Automatiza tu operación · Vende y cobra en línea · Centraliza tu negocio · Atiende y vende con IA · Lleva tu servicio al móvil · Capta clientes en internet
 - **Columna Empresa:** Nosotros · Cómo trabajamos · Proyectos · Productos · Blog
 - **Columna Servicios:** Estrategia y consultoría · Gestión de proyectos · Desarrollo de software · Automatización y datos · Infraestructura y soporte · Diseño de producto · Marca y comunicación · Capacitación
-- **Columna Contacto:** maynode.dev · team@maynode.dev · +44 7848 445738 · República Dominicana · remoto global
+- **Columna Contacto:** maynode.dev · team@maynode.dev · +1 (849) 439-3578 · República Dominicana · remoto global
 - **Legal:** © 2026 MAYNODE · antes Korsen Dev · Todos los derechos reservados · Privacidad · Términos
 
 ### 0.5 Botón de WhatsApp
@@ -270,7 +270,7 @@
 | 03 | Propuesta técnica | En 48 horas recibes una propuesta formal con alcance, tiempos y presupuesto. |
 
 - **→** Evaluar mi proyecto · **○** Escribir por WhatsApp
-- **Pie:** team@maynode.dev · +44 7848 445738
+- **Pie:** team@maynode.dev · +1 (849) 439-3578
 
 ---
 
@@ -505,7 +505,7 @@ Estructura: Hero (línea + descripción) → Servicios (lista 2 columnas) → En
 - **■** CONTACTO
 - **H1:** Hablemos de tu [lima]proyecto.[/lima]
 - **Lead:** Respondemos en menos de 24 horas, en tu zona horaria.
-- **Canales:** Web — maynode.dev · Correo — team@maynode.dev · Teléfono / WhatsApp — +44 7848 445738 · Sede — República Dominicana · remoto global
+- **Canales:** Web — maynode.dev · Correo — team@maynode.dev · Teléfono / WhatsApp — +1 (849) 439-3578 · Sede — República Dominicana · remoto global
 - **→** Evaluar mi proyecto
 
 ---

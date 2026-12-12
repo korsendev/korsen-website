@@ -5,7 +5,9 @@ export const SITE = {
   url: "https://www.maynode.dev",
   domain: "maynode.dev",
   email: "team@maynode.dev",
-  phone: "+44 7848 445738",
+  phone: "+1 (849) 439-3578",
+  /** Mismo número en E.164 (enlaces tel: y WhatsApp) */
+  phoneE164: "+18494393578",
   tagline: "Software que hace crecer tu negocio",
   location: "República Dominicana · remoto global",
 } as const
@@ -105,6 +107,22 @@ export const FOOTER = {
 export const WHATSAPP = {
   tooltip: "Hablemos por WhatsApp",
   message: "Hola MAYNODE, quiero evaluar un proyecto.",
+} as const
+
+/** Asistente virtual de la web (components/chat-widget.tsx). */
+export const CHAT = {
+  open: "Abrir asistente de MAYNODE",
+  close: "Cerrar asistente",
+  title: "Asistente MAYNODE",
+  subtitle: "Respuestas al instante sobre nuestros servicios",
+  greeting: "Hola, soy el asistente de MAYNODE. Pregúntame sobre servicios, soluciones, proyectos o cómo trabajamos.",
+  suggestions: ["¿Qué servicios ofrecen?", "¿Cómo trabajan un proyecto?", "¿Hacen apps móviles?", "¿Cuánto tarda un proyecto?"],
+  placeholder: "Escribe tu pregunta…",
+  send: "Enviar",
+  typing: "Escribiendo",
+  handoff: "Prefiero hablar con una persona por WhatsApp",
+  waPrefix: "Hola MAYNODE, vengo del asistente de la web:",
+  error: "No pude responder en este momento. Escríbenos por WhatsApp y te atendemos enseguida.",
 } as const
 
 export const CTA = {
