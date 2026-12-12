@@ -1,9 +1,8 @@
-import { WHATSAPP } from "@/lib/content/global"
+import { SITE, WHATSAPP } from "@/lib/content/global"
 
-/** E.164 solo dígitos, sin + (ej. UK: 447848445738) */
+/** Número de WhatsApp en E.164, solo dígitos y sin + (ej. RD: 18494393578). Fuente única: SITE.phoneE164. */
 export function getWhatsAppNumber(): string {
-  const raw = process.env.NEXT_PUBLIC_WHATSAPP_PHONE ?? "447848445738"
-  return raw.replace(/\D/g, "")
+  return SITE.phoneE164.replace(/\D/g, "")
 }
 
 export function buildWhatsAppUrl(message: string = WHATSAPP.message): string {

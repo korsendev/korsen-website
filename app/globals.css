@@ -421,6 +421,16 @@ html[data-bar-closed] .mn-bar { display: none; }
 .mn-safe-bottom { bottom: calc(20px + env(safe-area-inset-bottom)); }
 @media (min-width: 640px) { .mn-safe-bottom { bottom: calc(28px + env(safe-area-inset-bottom)); } }
 
+/* Asistente: botón encima del de WhatsApp y panel */
+.mn-safe-bottom-chat { bottom: calc(88px + env(safe-area-inset-bottom)); }
+@media (min-width: 640px) { .mn-safe-bottom-chat { bottom: calc(96px + env(safe-area-inset-bottom)); } }
+.mn-chat-panel { bottom: calc(156px + env(safe-area-inset-bottom)); width: min(400px, calc(100vw - 24px)); height: min(580px, calc(100dvh - 190px)); }
+@media (max-width: 639px) { .mn-chat-panel { left: 12px; right: 12px; width: auto; bottom: calc(12px + env(safe-area-inset-bottom)); height: min(620px, calc(100dvh - 24px)); } }
+.mn-typing { display: inline-flex; gap: 4px; padding: 4px 0; }
+.mn-typing i { width: 6px; height: 6px; border-radius: 999px; background: var(--mn-text-3); animation: mn-typing 1s infinite ease-in-out; }
+.mn-typing i:nth-child(2) { animation-delay: .15s; } .mn-typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes mn-typing { 0%, 80%, 100% { opacity: .3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
+
 /* Objetivos táctiles mínimos de 44 px en enlaces de lista */
 .mn-tap { display: inline-flex; align-items: center; min-height: 44px; }
 

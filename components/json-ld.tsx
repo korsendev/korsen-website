@@ -20,7 +20,7 @@ export function SiteJsonLd() {
         logo: { "@type": "ImageObject", url: `${SITE.url}/brand/maynode-isotipo.svg` },
         image: `${SITE.url}/opengraph-image`,
         email: SITE.email,
-        telephone: SITE.phone,
+        telephone: SITE.phoneE164,
         description: META.description,
         foundingDate: "2019",
         founder: { "@type": "Person", name: L.name, jobTitle: L.role },
@@ -28,7 +28,7 @@ export function SiteJsonLd() {
         address: { "@type": "PostalAddress", addressCountry: "DO" },
         knowsAbout: SERVICIOS.map((s) => s.title),
         knowsLanguage: ["es", "en"],
-        contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: SITE.email, telephone: SITE.phone, availableLanguage: ["es", "en"] }],
+        contactPoint: [{ "@type": "ContactPoint", contactType: "sales", email: SITE.email, telephone: SITE.phoneE164, availableLanguage: ["es", "en"] }],
         sameAs: ["https://bosqra.app"],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
