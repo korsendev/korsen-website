@@ -19,6 +19,9 @@ export const META = {
     "Grupo tecnológico que diseña, construye y opera software a medida, apps, automatizaciones y plataformas para empresas que quieren vender más, operar mejor y escalar.",
   keywords: [
     "MAYNODE",
+    "Maynode",
+    "qué es MAYNODE",
+    "MAYNODE República Dominicana",
     "maynode.dev",
     "desarrollo de software a medida",
     "apps móviles",
@@ -69,12 +72,17 @@ export const FOOTER = {
         { label: "Software en República Dominicana", href: "/desarrollo-de-software-republica-dominicana" },
         { label: "Software a medida", href: "/desarrollo-de-software-a-medida" },
         { label: "Apps móviles en RD", href: "/desarrollo-de-apps-moviles-republica-dominicana" },
+        { label: "Empresa de software en RD", href: "/empresa-de-desarrollo-de-software-republica-dominicana" },
+        { label: "Software en Latinoamérica", href: "/desarrollo-de-software-latinoamerica" },
+        { label: "Facturación NCF y e-CF", href: "/sistemas-de-facturacion-republica-dominicana" },
       ],
     },
     {
       title: "Empresa",
       links: [
         { label: "Nosotros", href: "/nosotros" },
+        { label: "¿Qué es MAYNODE?", href: "/que-es-maynode" },
+        { label: "Cómo elegir empresa de software", href: "/como-elegir-empresa-de-desarrollo-de-software" },
         { label: "Cómo trabajamos", href: "/como-trabajamos" },
         { label: "Proyectos", href: "/proyectos" },
   { label: "Cobertura", href: "/cobertura" },

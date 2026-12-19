@@ -7,7 +7,7 @@ import { SOLUCIONES } from "@/lib/content/soluciones"
 import { TECNOLOGIAS } from "@/lib/content/tecnologias"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const fixed = ["", "/soluciones", "/servicios", "/proyectos", "/cobertura", "/productos", "/productos/bosqra", "/como-trabajamos", "/nosotros", "/diagnostico", "/contacto", "/blog", "/privacidad", "/terminos"]
+  const fixed = ["", "/soluciones", "/servicios", "/proyectos", "/cobertura", "/productos", "/productos/bosqra", "/como-trabajamos", "/nosotros", "/que-es-maynode", "/como-elegir-empresa-de-desarrollo-de-software", "/diagnostico", "/contacto", "/blog", "/privacidad", "/terminos"]
   const landings = LANDINGS.map((l) => `/${l.slug}`)
   const dynamic = [
     ...SOLUCIONES.map((s) => `/soluciones/${s.slug}`),

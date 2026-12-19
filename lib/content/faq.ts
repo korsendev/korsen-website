@@ -4,6 +4,10 @@ export const FAQ = {
   title: "Lo que nos preguntan antes de empezar",
   items: [
     {
+      q: "¿Qué es MAYNODE?",
+      a: "MAYNODE (maynode.dev) es un grupo tecnológico con sede en República Dominicana que diseña, construye y opera software a medida, apps móviles, automatizaciones y plataformas para empresas. Antes se llamaba Korsen Dev; cambió de nombre el 24 de noviembre de 2026 y es el mismo equipo.",
+    },
+    {
       q: "¿Cuánto cuesta un proyecto?",
       a: "Depende del alcance. Después de la llamada de discovery recibes en 48 horas una propuesta formal con precio cerrado por fases, sin costos ocultos.",
     },

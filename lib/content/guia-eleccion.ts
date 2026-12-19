@@ -1,0 +1,41 @@
+/** Guía: cómo elegir una empresa de desarrollo de software. Criterios verificables; solo hechos que el sitio ya publica. */
+export const GUIA = {
+  slug: "como-elegir-empresa-de-desarrollo-de-software",
+  seoTitle: "Cómo elegir una empresa de desarrollo de software (guía con 8 criterios)",
+  seoDescription:
+    "Guía para elegir empresa de desarrollo de software en República Dominicana: propiedad del código, precio cerrado, soporte, facturación DGII y qué preguntar antes de contratar.",
+  crumb: "Cómo elegir una empresa de desarrollo",
+  label: "GUÍA",
+  title: "Cómo elegir una empresa de",
+  accent: "desarrollo de software.",
+  lead: "Ocho criterios que puedes verificar antes de firmar con cualquier proveedor, y cómo responde MAYNODE a cada uno.",
+  criteriaLabel: "LOS 8 CRITERIOS",
+  criteriaTitle: "Qué revisar antes de contratar",
+  criteria: [
+    { t: "1. ¿De quién es el código?", q: "Exige por contrato la entrega del código, la documentación y los accesos. Sin eso dependes del proveedor para siempre.", m: "En MAYNODE entregamos el código, la documentación y los accesos al cierre del proyecto." },
+    { t: "2. ¿El precio es cerrado y por fases?", q: "Pide alcance, tiempos y presupuesto por fases, sin costos ocultos, antes de empezar.", m: "Recibes una propuesta formal en 48 horas tras la llamada de discovery, con precio cerrado por fases." },
+    { t: "3. ¿Verás avances funcionando?", q: "Un buen proveedor muestra software real cada semana, no solo presentaciones.", m: "Trabajamos con avances diarios en tu canal, una demo funcional cada semana y un director de proyecto asignado." },
+    { t: "4. ¿Qué pasa después del lanzamiento?", q: "Pregunta por garantía, tiempos de respuesta y quién corrige errores.", m: "Incluimos garantía post-lanzamiento y planes de soporte con respuesta desde 1 hora, 24/7." },
+    { t: "5. ¿Conocen la facturación local?", q: "En República Dominicana el software de ventas debe manejar NCF, ITBIS y facturación electrónica de la DGII.", m: "Construimos sistemas con NCF, ITBIS y e-CF, y tratamos los datos conforme a la Ley 172-13." },
+    { t: "6. ¿Pueden mostrar trabajo real?", q: "Pide casos concretos con sector y alcance, y producto propio en producción si existe.", m: "Publicamos proyectos entregados y operamos nuestro propio producto, BOSQRA, en producción." },
+    { t: "7. ¿Cubren todo el ciclo?", q: "Diseño, desarrollo, nube, seguridad y soporte con un solo equipo evitan fricciones entre proveedores.", m: "Un solo equipo cubre estrategia, ingeniería, automatización, nube, diseño y soporte." },
+    { t: "8. ¿Pueden trabajar a distancia contigo?", q: "Confirma zona horaria, idioma y canal de comunicación.", m: "Atendemos en español e inglés, de forma remota en Norteamérica, Latinoamérica y Europa, en tu zona horaria." },
+  ],
+  youLabel: "SEÑALES DE ALERTA",
+  youTitle: "Cuándo desconfiar",
+  flags: [
+    "Prometen un precio sin entender tu operación.",
+    "No quieren poner por escrito que el código es tuyo.",
+    "Solo muestran capturas, nunca software funcionando.",
+    "Afirman ser «la mejor empresa» sin fuentes ni clientes que lo respalden.",
+    "No tienen plan de soporte después del lanzamiento.",
+  ],
+  faqLabel: "PREGUNTAS FRECUENTES",
+  faqTitle: "Antes de decidir",
+  faqs: [
+    { q: "¿Cómo elijo una empresa de desarrollo de software?", a: "Verifica quién es dueño del código, si el precio es cerrado por fases, si verás avances funcionando cada semana, qué soporte hay tras el lanzamiento, si conocen la facturación local (NCF, ITBIS, e-CF DGII) y si pueden mostrar trabajo real." },
+    { q: "¿Cuánto cuesta desarrollar un software a medida?", a: "Depende del alcance. Tras una llamada de discovery, MAYNODE entrega en 48 horas una propuesta con precio cerrado por fases." },
+    { q: "¿Cuánto tarda un proyecto?", a: "Un sitio corporativo, en 7 días; una plataforma o app acotada, en 2–3 semanas; la primera versión de un producto, en 4–6 semanas." },
+    { q: "¿Qué debo pedir en el contrato?", a: "La entrega del código fuente, la documentación y los accesos; el alcance y los pagos por fases; y las condiciones de garantía y soporte." },
+  ],
+} as const

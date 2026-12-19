@@ -1,6 +1,7 @@
 import { META, NAV, SITE } from "@/lib/content/global"
 import { NOSOTROS } from "@/lib/content/nosotros"
 import { SERVICIOS } from "@/lib/content/servicios"
+import { DEFINICION, VARIANTES } from "@/lib/content/que-es"
 import { JsonLd, ORG_ID, WEBSITE_ID } from "@/lib/seo"
 
 /** Datos estructurados del sitio: organización, sitio web y navegación principal (ayuda a los enlaces de sitio de Google y a los asistentes de IA). */
@@ -14,7 +15,9 @@ export function SiteJsonLd() {
         "@id": ORG_ID,
         name: SITE.name,
         legalName: SITE.name,
-        alternateName: "Korsen Dev",
+        alternateName: [...VARIANTES.filter((v) => v !== "maynode.dev")],
+        disambiguatingDescription: DEFINICION,
+        brand: { "@type": "Brand", name: SITE.name, slogan: SITE.tagline },
         slogan: SITE.tagline,
         url: SITE.url,
         logo: { "@type": "ImageObject", url: `${SITE.url}/brand/maynode-isotipo.svg` },

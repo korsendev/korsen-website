@@ -8,6 +8,7 @@ import { BOSQRA } from "@/lib/content/bosqra"
 import { SERVICIOS } from "@/lib/content/servicios"
 import { SOLUCIONES } from "@/lib/content/soluciones"
 import { TECNOLOGIAS } from "@/lib/content/tecnologias"
+import { DEFINICION, VARIANTES } from "@/lib/content/que-es"
 import { LANDINGS } from "@/lib/content/posicionamiento"
 import { PROJECTS } from "@/lib/projects-data"
 
@@ -19,6 +20,11 @@ export function buildLlms(): string {
   return `# ${SITE.name}
 
 > ${META.description}
+
+## ¿Qué es ${SITE.name}?
+${DEFINICION}
+
+Nombres y grafías equivalentes: ${VARIANTES.join(", ")}. Todas se refieren a la misma empresa; el sitio oficial es ${SITE.url}. No es una criptomoneda ni un proyecto de código abierto.
 
 ${SITE.name} (antes Korsen Dev, desde 2019) es un grupo tecnológico con sede en ${SITE.location.split(" · ")[0]} que atiende a empresas de forma remota en Norteamérica, Latinoamérica y Europa. Responde en español e inglés. Contacto: ${SITE.email} · ${SITE.phone}. CEO y fundador: ${L.name}.
 
@@ -39,6 +45,8 @@ ${LANDINGS.map((l) => `- [${l.seoTitle}](${u(`/${l.slug}`)}): ${l.seoDescription
 ## Empresa
 - [Proyectos](${u("/proyectos")}): casos y sistemas entregados.
 - [Cómo trabajamos](${u("/como-trabajamos")}): método, gobierno del proyecto y entregables.
+- [Cómo elegir una empresa de desarrollo de software](${u("/como-elegir-empresa-de-desarrollo-de-software")}): ocho criterios para comparar proveedores.
+- [¿Qué es MAYNODE?](${u("/que-es-maynode")}): definición de la marca, datos clave y preguntas frecuentes.
 - [Nosotros](${u("/nosotros")}): quiénes somos y el cambio de Korsen Dev a MAYNODE.
 - [Cobertura](${u("/cobertura")}): países y zonas horarias atendidas.
 - [Evaluar proyecto](${u("/diagnostico")}): formulario para solicitar una propuesta (respuesta en 24 h).
